@@ -1,0 +1,9 @@
+1236e2188b9bb9eee8986c2ddfd01bf1f61c7000 → 572580ccd1586b6ae8a9c6b07ee14aec52401a8c
+Files 2 → 2 · skipped 0 → 0
+Nodes 2 → 2 · edges 2 → 2
+~ node app.py::fn app #1
+- node dep.py::fn run #1
++ node dep.py::fn scale #1
+- edge app.py::fn app #1 → dep.py::fn run #1
++ edge app.py::fn app #1 → dep.py::fn scale #1
+

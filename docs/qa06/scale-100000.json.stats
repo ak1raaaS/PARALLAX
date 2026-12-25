@@ -1,0 +1,12 @@
+{
+  "files": 100,
+  "lines": 100000,
+  "save_ms": 994.5681,
+  "scan_ms": 689.2614,
+  "search_median_ms": 0.5453,
+  "symbols": 5000,
+  "update_ms": 18.493699999999997,
+  "peak_mib": 152.49609375,
+  "cpu_ms_sampled": 968.75,
+  "elapsed_ms": 2095.7737
+}

@@ -1,0 +1,235 @@
+[
+  {
+    "file": "app.py",
+    "flow": {
+      "data": [
+        [
+          0,
+          8,
+          "flag"
+        ],
+        [
+          0,
+          7,
+          "items"
+        ],
+        [
+          7,
+          10,
+          "item"
+        ],
+        [
+          10,
+          3,
+          "value"
+        ],
+        [
+          11,
+          3,
+          "value"
+        ]
+      ],
+      "edges": [
+        [
+          3,
+          1,
+          "return"
+        ],
+        [
+          5,
+          2,
+          "uncaught"
+        ],
+        [
+          6,
+          2,
+          "raise"
+        ],
+        [
+          5,
+          6,
+          "catch"
+        ],
+        [
+          9,
+          7,
+          "continue"
+        ],
+        [
+          10,
+          7,
+          "call → resume"
+        ],
+        [
+          10,
+          5,
+          "may throw"
+        ],
+        [
+          8,
+          10,
+          "true"
+        ],
+        [
+          8,
+          9,
+          "false"
+        ],
+        [
+          7,
+          8,
+          "loop"
+        ],
+        [
+          7,
+          3,
+          "done"
+        ],
+        [
+          4,
+          7,
+          "try"
+        ],
+        [
+          11,
+          4,
+          "next"
+        ],
+        [
+          0,
+          11,
+          "enter"
+        ]
+      ],
+      "line": 4,
+      "name": "app",
+      "nodes": [
+        {
+          "args": [],
+          "calls": [],
+          "kind": "entry",
+          "line": 4,
+          "reads": [],
+          "writes": [
+            "flag",
+            "items"
+          ]
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "exit",
+          "line": 14,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "exception",
+          "line": 4,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "return_statement",
+          "line": 14,
+          "reads": [
+            "value"
+          ],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "try_statement",
+          "line": 6,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "exception_dispatch",
+          "line": 6,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "raise_statement",
+          "line": 13,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "for_statement",
+          "line": 7,
+          "reads": [
+            "items"
+          ],
+          "writes": [
+            "item"
+          ]
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "if_statement",
+          "line": 8,
+          "reads": [
+            "flag"
+          ],
+          "writes": []
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "continue_statement",
+          "line": 11,
+          "reads": [],
+          "writes": []
+        },
+        {
+          "args": [
+            [
+              "item"
+            ]
+          ],
+          "calls": [
+            "scale"
+          ],
+          "kind": "expression_statement",
+          "line": 9,
+          "reads": [
+            "scale",
+            "item"
+          ],
+          "writes": [
+            "value"
+          ]
+        },
+        {
+          "args": [],
+          "calls": [],
+          "kind": "expression_statement",
+          "line": 5,
+          "reads": [],
+          "writes": [
+            "value"
+          ]
+        }
+      ],
+      "partial": false
+    },
+    "transfers": [
+      "L9 item → dep.py::scale · x",
+      "dep.py::scale L2 → L9 · value"
+    ]
+  }
+]

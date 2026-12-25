@@ -1,0 +1,52 @@
+   Compiling parallax v0.6.0 (D:\игп\PARALLAX)
+    Finished `release` profile [optimized] target(s) in 12.63s
+     Running unittests src\lib.rs (target\release\build\parallax/59bd7878331c2366\out\parallax-59bd7878331c2366.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (target\release\build\parallax/7d9759499765541b\out\parallax-7d9759499765541b.exe)
+
+running 4 tests
+test desktop::studio::tests::refresh_selected_flow ... ok
+test desktop::studio::tests::compare_git ... ok
+test desktop::drop_batch_and_render_graph ... ok
+test desktop::studio::tests::studio_workspace ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+
+     Running tests\grammars.rs (target\release\build\parallax/e231ae91a5e567ab\out\grammars-e231ae91a5e567ab.exe)
+
+running 3 tests
+test flow_evidence ... ok
+test real_sources ... ok
+test archive_limits ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\index.rs (target\release\build\parallax/fe60d1800fa4d59d\out\index-fe60d1800fa4d59d.exe)
+
+running 13 tests
+test exception_and_reaching_definitions ... ok
+test cycles ... ok
+test encodings_and_binary ... ok
+test ambiguous_and_missing ... ok
+test ts_and_rust ... ok
+test windows_executable ... ok
+test imports_over_duplicates ... ok
+test ignored_and_errors ... ok
+test loose_files ... ok
+test chain_and_storage ... ok
+test batch_file_only ... ok
+test cli_flow_filters_by_function ... ok
+test historical_edges_ignore_dirty_worktree ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.03s
+
+   Doc-tests parallax
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
