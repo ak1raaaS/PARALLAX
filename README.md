@@ -1,11 +1,7 @@
 # PARALLAX 0.6
 
-[![Rust](https://shields.io)](https://rust-lang.org)
-[![Platform](https://shields.io)]()
-[![Performance](https://shields.io)](docs/REPORT-0.6.ru.md)
-[![Документация](https://shields.io)](README.ru.md)
 
-**PARALLAX** is a high-performance local source code navigator and static analysis visualizer built in Rust. Explore **AST**, **CFG**, and **DFG** graphs, inspect **LSP** semantics, and audit **Git commit diffs** at ~180 FPS (tested up to 1,000,000 nodes).
+**PARALLAX** is a high-performance local source code navigator and static analysis visualizer built in Rust. Explore **AST**, **CFG**, and **DFG** graphs, inspect **LSP** semantics, and audit **Git commit diffs**.
 
 > 🇷🇺 **Русская версия документации:** [README.ru.md](README.ru.md) | 📊 **Отчет о тестировании и бенчмарках:** [docs/REPORT-0.6.ru.md](docs/REPORT-0.6.ru.md)
 
@@ -29,7 +25,7 @@
 
 ##  Key Features
 
-* **Blazing Fast Rendering:** Built with `egui` / `eframe` and hardware-accelerated `glow` backend. Renders **1,000,000 nodes at ~180 FPS** with full index readiness in under 9.7s (`docs/qa06/fps-1000000.log`).
+* **Benchmark.** The GUI indexed 1,000,000 generated Python lines (50,000 functions) in 9.65 s. The overview displayed up to 180 nodes without call edges. We measured 180 UI updates/s. Display FPS was not measured.
 * **Multi-Level Static Analysis:**
   * **AST:** Named syntax tree navigation with exact line and byte ranges.
   * **CFG:** Control flow visualization including branches (`if/else`), loops (`for`), and exception handling (`try/except`, `may throw`).
@@ -43,7 +39,7 @@
 ##  Quick Start
 
 ### Option 1: Pre-built Windows Binary (Recommended)
-1. Download `PARALLAX 0.6 win64.zip` from the **[Releases](https://github.com)** page.
+1. Download `PARALLAX-0.6-win64.zip` from the **[Releases](https://github.com/ak1raaaS/PARALLAX/releases/tag/v0.6.0)** page.
 2. Extract the archive and run `parallax.exe` (or `Start.cmd`).
 3. Open `controls/sample.ts` and select `square`:
    * Click **AST** to open the named syntax tree.
@@ -55,10 +51,10 @@
 **Requirements:** Rust (2024 Edition), C and C++ compilers, and Git (required for running tests).
 
 ```bash
-git clone https://github.com
+git clone https://github.com/ak1raaaS/PARALLAX.git
 cd PARALLAX
-cargo build --release
-cargo test
+cargo build --release --locked
+cargo test --release --locked
 ```
 
 > **LSP Helper Setup:** The LSP helper requires a sibling `lsp/` directory containing `node.exe`, `query.mjs`, and installed dependencies from `package-lock.json` (`npm install`). No automatic server installation is performed.

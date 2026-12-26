@@ -1,4 +1,4 @@
-   Compiling parallax v0.6.0 (D:\игп\PARALLAX)
+   Compiling parallax v0.6.0 (<project>)
     Finished `release` profile [optimized] target(s) in 12.63s
      Running unittests src\lib.rs (target\release\build\parallax/59bd7878331c2366\out\parallax-59bd7878331c2366.exe)
 

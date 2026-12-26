@@ -1,0 +1,1 @@
+square() { echo "$1"; }

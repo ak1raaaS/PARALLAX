@@ -168,7 +168,7 @@
     Checking fallible-streaming-iterator v0.1.9
     Checking streaming-iterator v0.1.9
     Checking serde_json v1.0.157
-   Compiling parallax v0.6.0 (D:\игп\PARALLAX)
+   Compiling parallax v0.6.0 (<project>)
     Checking eframe v0.31.1
     Checking tree-sitter v0.25.10
     Checking rusqlite v0.35.0

@@ -22,3 +22,21 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+/.local/
+/dist/
+/data/
+*.sqlite*
+/PARALLAX-*.zip
+/PARALLAX-*.tar.gz
+/PARALLAX-*.patch
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+.npmrc
+/credentials*.json
+/secrets*.json
